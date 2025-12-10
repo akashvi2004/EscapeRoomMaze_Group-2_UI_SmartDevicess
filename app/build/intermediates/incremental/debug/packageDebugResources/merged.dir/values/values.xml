@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">EscapeRoomMaze</string>
+    <style name="Base.Theme.EscapeRoomMaze" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.EscapeRoomMaze" parent="Base.Theme.EscapeRoomMaze"/>
+</resources>

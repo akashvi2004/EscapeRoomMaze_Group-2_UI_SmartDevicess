@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnBack
+id btnDown
+id btnInstructions
+id btnLeft
+id btnRight
+id btnStartGame
+id btnUp
+id mazeView
+id txtInstructions
+id txtLevel
+id txtTimer
+layout activity_game
+layout activity_instructions
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.EscapeRoomMaze
+style Theme.EscapeRoomMaze
+xml backup_rules
+xml data_extraction_rules

@@ -1,0 +1,6 @@
+com.example.rohit.escaperoommaze.test.app-tracing-1.2.0-0 C:\Users\rohit\.gradle\caches\8.9\transforms\7c29382d35517ae7a4c39b24f89b9bba\transformed\tracing-1.2.0\res
+com.example.rohit.escaperoommaze.test.app-core-1.6.1-1 C:\Users\rohit\.gradle\caches\8.9\transforms\c59b3d3686f2c84df8a07039c9941b40\transformed\core-1.6.1\res
+com.example.rohit.escaperoommaze.test.app-androidTest-2 C:\Users\rohit\US_SmartDevices\app\build\generated\res\resValues\androidTest\debug
+com.example.rohit.escaperoommaze.test.app-mergeDebugAndroidTestResources-3 C:\Users\rohit\US_SmartDevices\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.rohit.escaperoommaze.test.app-mergeDebugAndroidTestResources-4 C:\Users\rohit\US_SmartDevices\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.rohit.escaperoommaze.test.app-debugAndroidTest-5 C:\Users\rohit\US_SmartDevices\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
